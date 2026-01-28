@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn Uz — Системный курс</title>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --accent: #38bdf8;
+      --text: #f8fafc;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Montserrat', sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--card);
+      padding: 20px 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid var(--accent);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo { font-weight: 700; font-size: 1.5rem; color: var(--accent); }
+    nav a { color: var(--text); text-decoration: none; margin-left: 20px; font-weight: 600; transition: 0.3s; }
+    nav a:hover { color: var(--accent); }
+
+    .container { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+
+    .hero-section { text-align: center; margin-bottom: 60px; }
+    .hero-section h1 { font-size: 3rem; margin-bottom: 10px; }
+
+    .lesson-section {
+      margin-bottom: 80px;
+      position: relative;
+    }
+
+    .section-title {
+      border-left: 5px solid var(--accent);
+      padding-left: 20px;
+      margin-bottom: 30px;
+      font-size: 1.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr; /* Идеальная симметрия: Слово + Пример */
+      gap: 30px;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 30px;
+      border-radius: 20px;
+      border: 1px solid rgba(255,255,255,0.05);
+      transition: 0.4s;
+    }
+
+    .card:hover { transform: translateY(-5px); border-color: var(--accent); }
+
+    .card span { color: var(--accent); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; }
+    .card b { font-size: 2rem; display: block; margin: 10px 0; }
+    .card p { margin: 0; opacity: 0.8; font-size: 1.1rem; }
+
+    @media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">UZ-LEARN</div>
+    <nav>
+      <a href="index.html">Курс</a>
+      <a href="numbers.html">Числа</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="hero-section">
+      <h1>Интерактивный курс</h1>
+      <p>Симметрия теории и практики</p>
+    </div>
+
+    <!-- УРОК 1 -->
+    <div class="lesson-section">
+      <h2 class="section-title">01. Приветствие</h2>
+      <div class="grid">
+        <div class="card">
+          <span>Слово</span>
+          <b>Salom</b>
+          <p>Привет</p>
+        </div>
+        <div class="card">
+          <span>Пример</span>
+          <b>Assalomu alaykum!</b>
+          <p>Мир вам (вежливое приветствие)</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- УРОК 2 -->
+    <div class="lesson-section">
+      <h2 class="section-title">02. Предметы</h2>
+      <div class="grid">
+        <div class="card">
+          <span>Слово</span>
+          <b>Kitob</b>
+          <p>Книга</p>
+        </div>
+        <div class="card">
+          <span>Пример</span>
+          <b>Bu qiziqarli kitob.</b>
+          <p>Это интересная книга.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- УРОК 3 -->
+    <div class="lesson-section">
+      <h2 class="section-title">03. Места</h2>
+      <div class="grid">
+        <div class="card">
+          <span>Слово</span>
+          <b>Maktab</b>
+          <p>Школа</p>
+        </div>
+        <div class="card">
+          <span>Пример</span>
+          <b>Men maktabga boraman.</b>
+          <p>Я иду в школу.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="container">
+
+    <!-- БЛОК 4: МЕСТОИМЕНИЯ (Грамматика) -->
+    <div class="lesson-section">
+      <h2 class="section-title">04. Кто говорит? (Kishilik olmoshlari)</h2>
+      <div class="grid" style="grid-template-columns: repeat(3, 1fr);">
+        <div class="card"><b>Men</b><p>Я</p></div>
+        <div class="card"><b>Sen</b><p>Ты</p></div>
+        <div class="card"><b>U</b><p>Он / Она</p></div>
+        <div class="card"><b>Biz</b><p>Мы</p></div>
+        <div class="card"><b>Siz</b><p>Вы</p></div>
+        <div class="card"><b>Ular</b><p>Они</p></div>
+      </div>
+    </div>
+  
+    <!-- БЛОК 5: ЖИЗНЕННЫЕ СИТУАЦИИ -->
+    <div class="lesson-section">
+      <h2 class="section-title">05. Разговорные фразы</h2>
+      <div class="grid">
+        <div class="card">
+          <span>Вопрос</span>
+          <b>Ismingiz nima?</b>
+          <p>Как вас зовут?</p>
+        </div>
+        <div class="card">
+          <span>Ответ</span>
+          <b>Mening ismim...</b>
+          <p>Меня зовут...</p>
+        </div>
+        <div class="card">
+          <span>Вопрос</span>
+          <b>Qayerdansiz?</b>
+          <p>Откуда вы?</p>
+        </div>
+        <div class="card">
+          <span>Ответ</span>
+          <b>Men O'zbekistondaman.</b>
+          <p>Я из Узбекистана.</p>
+        </div>
+      </div>
+    </div>
+  
+    <!-- БЛОК 6: ДЕЙСТВИЯ (Глаголы) -->
+    <div class="lesson-section">
+      <h2 class="section-title">06. Что делать? (Fe'llar)</h2>
+      <div class="grid" style="grid-template-columns: 1fr 1fr 1fr 1fr;">
+        <div class="card"><b>Yemoq</b><p>Есть</p></div>
+        <div class="card"><b>Ichmoq</b><p>Пить</p></div>
+        <div class="card"><b>Uxlamoq</b><p>Спать</p></div>
+        <div class="card"><b>Gapirmoq</b><p>Говорить</p></div>
+      </div>
+    </div>
+  
+  </div>
+  
+</body>
+</html>

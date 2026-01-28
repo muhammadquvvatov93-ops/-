@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Все Числа — O'zbek Tili</title>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --accent: #fbbf24;
+      --text: #f8fafc;
+    }
+
+    body {
+      margin: 0;
+      text-align: center;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Montserrat', sans-serif;
+    }
+    
+    header { background: var(--card); padding: 40px 20px; border-bottom: 2px solid var(--accent); }
+
+    .nav-link {
+      display: inline-block;
+      margin: 20px;
+      color: var(--accent);
+      text-decoration: none;
+      border: 1px solid var(--accent);
+      padding: 10px 25px;
+      border-radius: 50px;
+      transition: 0.3s;
+    }
+    .nav-link:hover { background: var(--accent); color: #000; }
+
+    .container { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+
+    .lesson-section { margin-bottom: 60px; text-align: left; }
+    
+    .section-title { 
+      border-left: 5px solid var(--accent); 
+      padding-left: 15px; 
+      margin-bottom: 25px; 
+      font-size: 1.5rem; 
+      text-transform: uppercase;
+    }
+
+    /* АНИМАЦИЯ ПОЯВЛЕНИЯ */
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .grid { 
+      display: grid; 
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+      gap: 15px; 
+    }
+
+    .card {
+      background: var(--card);
+      padding: 20px;
+      border-radius: 15px;
+      border: 1px solid rgba(255,255,255,0.05);
+      transition: 0.3s;
+      animation: slideIn 0.6s ease forwards;
+      opacity: 0;
+    }
+
+    .card:hover { transform: scale(1.05); border-color: var(--accent); box-shadow: 0 0 15px rgba(251, 191, 36, 0.2); }
+    .card b { font-size: 1.6rem; color: var(--accent); display: block; }
+    .card p { margin: 5px 0 0; opacity: 0.8; font-weight: 600; }
+
+    /* Задержка для плавного появления */
+    .card:nth-child(n) { animation-delay: 0.1s; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>O'zbek Sonlari</h1>
+    <p>Полный справочник: от 1 до 1000</p>
+  </header>
+
+  <a href="index.html" class="nav-link">← На главную</a>
+
+  <div class="container">
+
+    <!-- ЕДИНИЦЫ -->
+    <div class="lesson-section">
+      <h2 class="section-title">01. Единицы (Birliklar)</h2>
+      <div class="grid">
+        <div class="card"><b>1</b><p>Bir</p></div>
+        <div class="card"><b>2</b><p>Ikki</p></div>
+        <div class="card"><b>3</b><p>Uch</p></div>
+        <div class="card"><b>4</b><p>To'rt</p></div>
+        <div class="card"><b>5</b><p>Besh</p></div>
+        <div class="card"><b>6</b><p>Olti</p></div>
+        <div class="card"><b>7</b><p>Yetti</p></div>
+        <div class="card"><b>8</b><p>Sakkiz</p></div>
+        <div class="card"><b>9</b><p>To'qqiz</p></div>
+      </div>
+    </div>
+
+    <!-- ДЕСЯТКИ -->
+    <div class="lesson-section">
+      <h2 class="section-title">02. Десятки (O'nliklar)</h2>
+      <div class="grid">
+        <div class="card"><b>10</b><p>O'n</p></div>
+        <div class="card"><b>20</b><p>Yigirma</p></div>
+        <div class="card"><b>30</b><p>O'ttiz</p></div>
+        <div class="card"><b>40</b><p>Qirq</p></div>
+        <div class="card"><b>50</b><p>Ellik</p></div>
+        <div class="card"><b>60</b><p>Oltmish</p></div>
+        <div class="card"><b>70</b><p>Yetmish</p></div>
+        <div class="card"><b>80</b><p>Sakson</p></div>
+        <div class="card"><b>90</b><p>To'qson</p></div>
+      </div>
+    </div>
+
+    <!-- СОТНИ И ТЫСЯЧИ -->
+    <div class="lesson-section">
+      <h2 class="section-title">03. Сотни и Тысячи</h2>
+      <div class="grid">
+        <div class="card"><b>100</b><p>Yuz</p></div>
+        <div class="card"><b>500</b><p>Besh yuz</p></div>
+        <div class="card"><b>1000</b><p>Ming</p></div>
+      </div>
+    </div>
+
+    <!-- ПРАВИЛО -->
+    <div class="lesson-section">
+      <h2 class="section-title">04. Как это работает?</h2>
+      <div class="card" style="text-align: left; border-left: 5px solid #38bdf8; max-width: 100%;">
+        <p>Просто ставь слова друг за другом:</p>
+        <p style="margin-top: 10px;"><b>42</b> = Qirq (40) + Ikki (2) → <b>Qirq ikki</b></p>
+        <p><b>555</b> = Besh yuz (500) + Ellik (50) + Besh (5) → <b>Besh yuz ellik besh</b></p>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
+
+</html>
